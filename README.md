@@ -9,6 +9,10 @@ and read and written through the Supabase REST API with `fetch()`.
 - **Statistics page:** https://vistula-team-project-73196.github.io/vistula-task-manager-extended/statistics.html
 - **Application info:** https://vistula-team-project-73196.github.io/vistula-task-manager-extended/info.json
 
+## Team collaboration (Pull Requests)
+
+- Pull Request from my partner (student 71616) that adds the statistics page, reviewed and merged into this repository: https://github.com/vistula-team-project-73196/vistula-task-manager-extended/pull/1
+
 ## Features
 
 - Display, create, edit and delete tasks, mark them as completed or incomplete
